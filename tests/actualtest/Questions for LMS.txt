@@ -1,0 +1,687 @@
+1. A tertiary amine drug that crosses the blood–brain barrier is chemically converted into a quaternary ammonium compound.
+
+What is the most likely pharmacological consequence?
+
+A. No change in biological activity because the functional group is preserved
+B. Reduced membrane permeability and loss of central effects
+C. Increased potency due to permanent positive charge
+D. Increased CNS penetration and faster onset
+
+Answer: B
+
+2. Two drugs bind the same receptor. Drug A activates it, while Drug B blocks it. Both share a similar functional group but differ in 3D orientation.
+
+This best demonstrates that:
+
+A. All similar structures produce identical effects
+B. Molecular fit and orientation determine biological response
+C. Functional groups alone determine activity
+D. Binding strength is unrelated to molecular shape
+
+Answer: B
+
+3. A medicinal chemist increases the lipophilicity of a compound to improve membrane penetration. However, toxicity increases significantly.
+
+This outcome most likely reflects:
+
+A. Increased tissue distribution and off-target interactions
+B. Decreased metabolic stability
+C. Lipophilicity has no role in drug action
+D. Reduced receptor binding
+
+Answer: A
+
+4. A drug is structurally modified to reduce toxicity while maintaining receptor binding. The modification preserves the pharmacophore but reduces non-essential bulk.
+
+The medicinal chemistry principle applied is:
+
+A. Increasing polarity to increase potency
+B. Eliminating SAR considerations
+C. Structural simplification while preserving essential features
+D. Receptor antagonism
+
+Answer: C
+
+5. A compound shows strong receptor binding in vitro but fails in vivo due to rapid degradation.
+
+This illustrates that medicinal chemistry must consider:
+
+A. Only functional groups
+B. Only receptor fit
+C. Stability and pharmacokinetics in addition to binding
+D. Synthetic accessibility alone
+
+Answer: C
+
+6. Two opioid drugs differ slightly in structure. One produces euphoria, the other produces mixed agonist-antagonist effects.
+
+This difference most strongly supports which medicinal chemistry principle?
+
+A. Drug behavior cannot be predicted from structure
+B. Small structural changes can alter receptor interaction mode
+C. All opioids behave identically
+D. Functional groups are irrelevant
+
+Answer: B
+
+7. A drug is modified into a salt form. The active pharmacophore is unchanged.
+
+What property is most likely being optimized?
+
+A. Molecular target identity
+B. Solubility and formulation characteristics
+C. Intrinsic efficacy
+D. Receptor selectivity
+
+Answer: B
+
+8. A compound structurally resembles acetylcholine but fails to activate the receptor.
+
+The most scientifically defensible explanation is:
+
+A. Receptors respond randomly
+B. Functional groups are unrelated to activity
+C. Same functional group does not guarantee correct spatial alignment
+D. It lacks carbon atoms
+
+Answer: C
+
+9. A medicinal chemist predicts a potential drug–drug interaction based on structural similarity to a known CYP substrate.
+
+This prediction reflects which core skill of medicinal chemistry?
+
+A. Memorizing drug names
+B. Anticipating biological behavior from structure
+C. Ignoring pharmacokinetics
+D. Synthetic pathway design
+
+Answer: B
+
+10. A compound is modified to better “fit” the binding pocket of a receptor by reducing steric clashes.
+
+The expected result is:
+
+A. Decreased binding affinity
+B. Reduced selectivity
+C. Improved interaction strength and biological response
+D. Elimination of all side effects
+
+Answer: C
+
+11. Compound A has:
+MW = 520
+LogP = 4.2
+HBD = 2
+HBA = 6
+
+Which is the most appropriate interpretation?
+
+A. The compound is ideal because lipophilicity is optimal
+B. The compound shows moderate risk due to molecular size
+C. The compound is guaranteed to fail oral absorption
+D. The compound violates multiple Ro5 parameters
+
+Answer: B
+
+12. Two compounds pass Lipinski’s Rule of 5.
+Compound X: TPSA = 160 Å²
+Compound Y: TPSA = 95 Å²
+
+Which is more likely to show poor intestinal permeability?
+
+A. Y, because lower TPSA reduces solubility
+B. Y, because TPSA correlates only with toxicity
+C. X, because excessive polarity increases desolvation cost
+D. X, because TPSA does not affect permeability
+
+Answer: C
+
+13. A compound has:
+LogP = 6.2
+TPSA = 80 Å²
+
+Based on Egan and Pfizer considerations, the primary risk is:
+
+A. Poor membrane partitioning
+B. Solubility and toxicity risk due to high lipophilicity
+C. Excessive polarity
+D. Excessive flexibility
+
+Answer: B
+
+14. A drug candidate has:
+HBD = 1
+HBA = 2
+TPSA = 70 Å²
+Rotatable bonds = 16
+
+Despite passing Lipinski, poor oral bioavailability is observed. The most likely explanation is:
+
+A. Low molecular weight
+B. High molecular flexibility causing entropy penalty
+C. Insufficient lipophilicity
+D. Excessive hydrogen bonding
+
+Answer: B
+
+15. Compound A and Compound B have identical HBD and HBA counts.
+However, Compound A has TPSA = 85 Å² while Compound B has TPSA = 145 Å².
+
+This demonstrates that:
+
+A. Veber’s rule ignores polarity
+B. HBD/HBA count alone fully predicts permeability
+C. Lipinski and Veber always agree
+D. TPSA integrates overall polarity better than raw counts
+
+Answer: D
+
+16. A CNS drug candidate lies inside the “egg white” region of the BOILED-Egg model but outside the yolk.
+
+This suggests:
+
+A. Good GI absorption but limited BBB penetration
+B. Excessive toxicity risk
+C. High BBB penetration
+D. Poor permeability overall
+
+Answer: A
+
+17. A compound has MW = 320, LogP = 2.1, TPSA = 135 Å², Rotatable bonds = 7.
+
+It passes Lipinski and Veber but fails Egan.
+
+The most reasonable conclusion is:
+
+A. The compound is non-drug-like
+B. Intestinal permeability risk remains despite acceptable size
+C. Flexibility is excessive
+D. Molecular weight is too low
+
+Answer: B
+
+18. A virtual screening campaign identifies many compounds with MW < 150.
+
+Which rule would most appropriately flag these as chemically unrealistic drug candidates?
+
+A. Pfizer
+B. Veber
+C. Ghose
+D. Egan
+
+Answer: C
+
+19. A compound has LogP = 4.5 and TPSA = 60 Å².
+It shows strong BBB penetration but causes CNS side effects in a peripheral-target drug.
+
+What medicinal chemistry decision is most appropriate?
+
+A. Increase rotatable bonds
+B. Increase lipophilicity further
+C. Increase polarity to reduce BBB penetration
+D. Decrease molecular weight
+
+Answer: C
+
+20. Compound X has LogP = 1.0 and TPSA = 120 Å².
+Compound Y has LogP = 3.5 and TPSA = 110 Å².
+
+Which is more likely to partition effectively into membranes?
+
+A. Both equally
+B. Y, due to better lipophilicity balance
+C. X, because TPSA dominates
+D. X, due to higher polarity
+
+Answer: B
+
+21. A compound violates only one Lipinski parameter: HBA = 12.
+
+However, TPSA = 85 Å² and LogP = 3.
+
+Which is the most defensible interpretation?
+
+A. Immediate rejection
+B. Moderate risk but not automatic failure
+C. Excessive molecular flexibility
+D. Guaranteed poor permeability
+
+Answer: B
+
+22. A molecule shows excellent potency but lies completely outside the BOILED-Egg model.
+
+The most likely issue is:
+
+A. Poor permeability and exposure
+B. Excessive hydrogen bonding
+C. Low molecular weight
+D. Poor receptor binding
+
+Answer: A
+
+23. Two compounds have identical MW and LogP.
+Compound A has 4 rotatable bonds.
+Compound B has 14 rotatable bonds.
+
+Which is more likely to suffer from poor membrane permeability?
+
+A. A, due to low flexibility
+B. Neither; rotatable bonds do not matter
+C. B, due to entropy cost during binding and desolvation
+D. A, due to rigidity
+
+Answer: C
+
+24. A highly lipophilic compound (LogP 5.5) demonstrates late-stage toxicity in development.
+
+This most strongly aligns with which rule-based concern?
+
+A. Lipinski MW parameter
+B. Pfizer rule
+C. Veber rule
+D. Ghose filter
+
+Answer: B
+
+25. A lead compound for a gastrointestinal infection has:
+LogP = 0.5
+TPSA = 160 Å²
+
+Despite poor systemic absorption, it shows good clinical activity.
+
+The most reasonable explanation is:
+
+A. It violates all rules and should fail
+B. Poor absorption is acceptable for a local GI target
+C. TPSA is irrelevant
+D. Lipophilicity is too high
+
+Answer: B
+
+26. A ligand contains a phenyl ring positioned parallel to a phenylalanine residue in the receptor.
+
+Which interaction most likely contributes significantly to binding?
+
+A. Hydrogen bond
+B. π–π stacking
+C. Covalent bond
+D. Salt bridge
+
+Answer: B
+
+27. A drug’s –OH group forms a hydrogen bond with a receptor carbonyl oxygen. The –OH is replaced with –OCH₃.
+
+What is the most likely consequence?
+
+A. Formation of salt bridge
+B. Loss of hydrogen bond donation capability
+C. Stronger hydrogen bond formation
+D. Increased electrostatic anchoring
+
+Answer: B
+
+28. A ligand binds tightly due to multiple hydrophobic contacts. A polar substituent is introduced into the hydrophobic pocket.
+
+What is the most likely outcome?
+
+A. Improved specificity
+B. Increased affinity
+C. Destabilization due to poor desolvation
+D. Formation of new salt bridge
+
+Answer: C
+
+29. A tertiary amine in a drug is protonated at physiological pH and positioned near an aspartic acid residue.
+
+Which interaction is most likely?
+
+A. π–π stacking
+B. Salt bridge (ion–ion interaction)
+C. Hydrophobic interaction
+D. Hydrogen bonding only
+
+Answer: B
+
+30. A hydrogen bond donor and acceptor are present but misaligned in 3D space.
+
+What is the expected binding consequence?
+
+A. Strong hydrogen bonding regardless of geometry
+B. Strong electrostatic attraction
+C. Increased hydrophobic stabilization
+D. No hydrogen bond due to poor directionality
+
+Answer: D
+
+31. A ligand contains an aromatic ring near a lysine side chain (positively charged).
+
+Which interaction may contribute?
+
+A. Hydrogen bond only
+B. Hydrophobic exclusion only
+C. Cation–π interaction
+D. Face-to-face π–π stacking
+
+Answer: C
+
+32. A hydrophobic ligand is buried in a non-polar pocket. Water molecules are expelled upon binding.
+
+The primary thermodynamic driver is:
+
+A. Decrease in molecular flexibility
+B. Entropy increase from water release
+C. Enthalpic hydrogen bond formation
+D. Covalent bond formation
+
+Answer: B
+
+33. A phenyl ring is replaced with a cyclohexyl ring (non-aromatic).
+
+Which interaction is most likely reduced?
+
+A. Hydrogen bond donation
+B. Electrostatic interaction
+C. Hydrophobic interaction
+D. π–π stacking capability
+
+Answer: D
+
+34. A ligand binds weakly. Addition of a carboxylate group improves binding when positioned near arginine.
+
+Why?
+
+A. Formation of salt bridge interaction
+B. Reduced steric bulk
+C. Enhanced π–π stacking
+D. Increased hydrophobicity
+
+Answer: A
+
+35. A drug binds specifically due to two directional hydrogen bonds. A bulky group is added nearby causing steric clash.
+
+The most likely result:
+
+A. Increased affinity
+B. Unchanged binding
+C. Stronger electrostatic interaction
+D. Reduced binding due to disrupted orientation
+
+Answer: D
+
+36. A ligand contains multiple aromatic rings but shows poor specificity.
+
+This most likely reflects:
+
+A. Excess hydrogen bonding
+B. Covalent modification
+C. Hydrophobic-driven affinity without directional specificity
+D. Strong electrostatic anchoring
+
+Answer: C
+
+37. Replacing a neutral amine with a permanently charged quaternary ammonium group increases binding strength but reduces membrane permeability.
+
+This illustrates:
+
+A. Hydrogen bonding dominates membrane crossing
+B. Electrostatic interactions improve anchoring but affect pharmacokinetics
+C. Hydrophobic interactions increase solubility
+D. π–π stacking governs permeability
+
+Answer: B
+
+38. A ligand forms a hydrogen bond and a π–π interaction simultaneously.
+
+Why is binding significantly stronger than either alone?
+
+A. Hydrogen bonds dominate entirely
+B. Binding is additive through an interaction network
+C. π interactions are covalent
+D. Interactions act independently
+
+Answer: B
+
+39. A ligand modification increases lipophilicity, strengthening hydrophobic contacts, but decreases water solubility.
+
+This reflects which medicinal chemistry trade-off?
+
+A. π–π vs electrostatic
+B. Affinity vs solubility
+C. Hydrogen bond vs steric clash
+D. Specificity vs flexibility
+
+Answer: B
+
+40. A ligand loses activity after removing a single hydrogen bond donor, despite retaining hydrophobic contacts.
+
+This most strongly indicates:
+
+A. π interactions are unnecessary
+B. Hydrophobic interactions dominate entirely
+C. Electrostatics were absent
+D. Hydrogen bonds contribute to specificity and correct positioning
+
+Answer: D
+
+41. A series of β₂-agonist analogs all retain a protonated amine and β-hydroxyl group. Removal of the aromatic ring reduces potency but does not abolish activity.
+
+Which is the most defensible conclusion?
+
+A. The aromatic ring is non-essential but contributes to affinity
+B. None of the features are pharmacophoric
+C. The aromatic ring is pharmacophoric
+D. The protonated amine is non-essential
+
+Answer: A
+
+42. A drug analog removes the protonated amine and replaces it with a neutral amide. Activity is completely lost.
+
+This most strongly indicates that the protonated amine:
+
+A. Is modifiable without consequence
+B. Is an essential pharmacophoric feature
+C. Only affects ADMET
+D. Contributes only to solubility
+
+Answer: B
+
+43. Two molecules share identical functional groups but differ in stereochemistry. One is active, the other inactive.
+
+This most strongly supports:
+
+A. Functional group presence alone determines activity
+B. Molecular weight determines activity
+C. Spatial orientation determines pharmacophore alignment
+D. 2D structure is sufficient to predict binding
+
+Answer: C
+
+44. A medicinal chemist lengthens the spacer between a protonated amine and aromatic ring from 2 carbons to 5 carbons. Activity drops significantly.
+
+The most likely explanation is:
+
+A. Increased hydrogen bonding
+B. Increased lipophilicity
+C. Disrupted spatial relationship required for simultaneous receptor interactions
+D. Improved conformational rigidity
+
+Answer: C
+
+45. An analog retains all pharmacophoric features but introduces a bulky substituent away from the binding site, improving selectivity.
+
+This suggests the bulky group is:
+
+A. Non-essential but modulates selectivity
+B. Required for hydrogen bonding
+C. Pharmacophoric
+D. Essential for receptor anchoring
+
+Answer: A
+
+46. In a receptor where Asp113 anchors a protonated amine, replacing the amine with a quaternary ammonium increases binding strength but reduces oral absorption.
+
+This illustrates:
+
+A. Spacer length is irrelevant
+B. Aromatic ring is the dominant interaction
+C. Pharmacophore and ADMET are independent
+D. Essential pharmacophoric feature may conflict with drug-likeness
+
+Answer: D
+
+47. Two chemically unrelated molecules activate the same receptor with similar potency and share only a protonated amine and an aromatic ring at similar distances.
+
+This demonstrates:
+
+A. The receptor dictates the pharmacophore
+B. Pharmacophores are structure-specific
+C. Completely different molecules cannot share pharmacophores
+D. Molecular formula determines binding
+
+Answer: A
+
+48. A ligand contains all necessary functional groups but adopts a conformation where the amine and aromatic ring cannot align simultaneously with receptor residues.
+
+The expected result is:
+
+A. Improved specificity
+B. Full agonist activity
+C. Stronger electrostatic interaction
+D. Reduced or absent activity due to improper 3D alignment
+
+Answer: D
+
+49. A modification removes a β-hydroxyl group that participates in hydrogen bonding with serine residues. Potency decreases but activity remains measurable.
+
+Which is most accurate?
+
+A. The β-hydroxyl determines receptor subtype
+B. The β-hydroxyl contributes to affinity but is not absolutely essential
+C. The β-hydroxyl is essential
+D. The spacer is non-essential
+
+Answer: B
+
+50. A medicinal chemist attempts scaffold hopping while preserving:
+• Protonated amine
+• Aromatic ring
+• Correct 2–3 carbon spacing
+
+This strategy is justified because:
+
+A. Molecular weight is unchanged
+B. 2D similarity guarantees activity
+C. Pharmacophoric spatial relationships are maintained
+D. Functional group identity is irrelevant
+
+Answer: C
+
+51. A congeneric series shows decreasing potency after adding increasingly bulky substituents at a position near the binding pocket entrance.
+
+What is the most likely SAR explanation?
+
+A. Reduced ionization
+B. Increased lipophilicity
+C. Increased hydrogen bonding
+D. Steric clash reducing optimal binding fit
+
+Answer: D
+
+52. Two analogs differ only in a substituent that shifts pKa from 9 to 6.5. The target requires a protonated amine for ionic anchoring.
+
+At physiological pH (7.4), which compound is expected to bind more strongly?
+
+A. Both equally
+B. The pKa 6.5 compound
+C. Neither; ionization is irrelevant
+D. The pKa 9 compound
+
+Answer: D
+
+53. A medicinal chemist increases lipophilicity and observes improved in vitro potency but reduced in vivo efficacy.
+
+Which is the most defensible interpretation?
+
+A. Binding affinity decreased
+B. Exposure likely dropped due to solubility or metabolic issues
+C. Electronic effects dominate
+D. The assay was incorrect
+
+Answer: B
+
+54. In a congeneric series, removing a hydrogen bond donor eliminates activity completely.
+
+This most strongly suggests the removed group was:
+
+A. Affecting lipophilicity only
+B. Part of the pharmacophore
+C. Increasing metabolic stability
+D. A substituent tuning potency
+
+Answer: B
+
+55. Two compounds show similar binding affinity, but one has significantly reduced potency in a cell-based assay.
+
+Which is the most plausible explanation?
+
+A. Increased steric complementarity
+B. Lower membrane permeability
+C. Reduced receptor interaction
+D. Improved solubility
+
+Answer: B
+
+56. A substituent change increases electron withdrawal near a carbonyl oxygen involved in hydrogen bonding.
+
+What is the most likely effect?
+
+A. Reduced hydrogen bond acceptor strength
+B. Elimination of aromaticity
+C. Increased hydrogen bond acceptor strength
+D. Increased steric bulk
+
+Answer: C
+
+57. In an SAR study, activity fluctuates unpredictably when multiple substituents are modified simultaneously.
+
+Which key SAR principle was likely violated?
+
+A. Increase steric bulk gradually
+B. Optimize lipophilicity first
+C. Change one structural feature at a time
+D. Use only binding assays
+
+Answer: C
+
+58. A bulky substituent improves selectivity for one receptor subtype over another but slightly reduces overall potency.
+
+This is best explained by:
+
+A. Electronic withdrawal dominance
+B. Hydrogen bond removal
+C. Steric effects influencing subtype pocket fit
+D. Loss of pharmacophore
+
+Answer: C
+
+59. A compound shows reduced potency after adding a polar substituent to a hydrophobic pocket-facing position.
+
+The most likely cause is:
+
+A. Improved solubility
+B. Increased ionic anchoring
+C. Disrupted hydrophobic interactions
+D. Reduced steric clash
+
+Answer: C
+
+60. A compound’s potency increases steadily with lipophilicity, but beyond a certain point, activity plateaus while toxicity rises.
+
+This illustrates:
+
+A. Multi-parameter optimization requirement
+B. Electronic dominance
+C. Pharmacophore elimination
+D. Steric underfitting
+
+Answer: A
